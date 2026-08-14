@@ -107,21 +107,22 @@ export default function HomeSection() {
                     </div>
                 </div>
 
-                {/* Right Image Container */}
+                {/* Right Image Container (Circular Avatar DP) */}
                 <div className="lg:col-span-5 flex justify-center items-center">
-                    <div className="relative">
+                    <div className="relative group">
                         {/* Ambient subtle glow background */}
-                        <div className="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-emerald-500/20 to-teal-500/20 blur-2xl -z-10"></div>
+                        <div className="absolute -inset-2 rounded-full bg-gradient-to-tr from-emerald-500/30 via-teal-500/20 to-emerald-600/30 blur-xl opacity-75 group-hover:opacity-100 transition duration-500 -z-10"></div>
                         
-                        <div className="relative rounded-3xl p-2 bg-white/80 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 shadow-2xl backdrop-blur-sm">
-                            <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800">
+                        {/* Circular Ring Container */}
+                        <div className="relative rounded-full p-2.5 bg-white/80 dark:bg-slate-900/80 border-2 border-slate-200/80 dark:border-slate-800 shadow-2xl backdrop-blur-sm">
+                            <div className="relative w-60 h-60 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-full overflow-hidden bg-slate-100 dark:bg-slate-800 ring-4 ring-emerald-500/20 dark:ring-emerald-500/30">
                                 <Image
                                     width={400}
                                     height={400}
                                     src="/profile.jpg"
                                     alt="Gulshan Pratap"
                                     priority
-                                    className="w-full h-full object-cover object-top hover:scale-105 transition duration-500"
+                                    className="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
                                 />
                             </div>
                         </div>
