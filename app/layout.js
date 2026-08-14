@@ -1,6 +1,6 @@
-// Importing Neccessary Packages //
 import { Outfit } from "next/font/google";
 import "./globals.css";
+import { ThemeProvider } from "../components/ThemeProvider";
 
 // Declaring Font //
 const font = Outfit({ weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'], style: ['normal'], subsets: ['latin'], display: 'swap' });
@@ -39,8 +39,6 @@ export const metadata = {
     images: ["/profile.jpg"],
   },
 
-  manifest: "/site.webmanifest",
-
   alternates: { canonical: "https://dev-gulshan-pratap.vercel.app", languages: { en: "https://dev-gulshan-pratap.vercel.app" } },
 
   category: "portfolio",
@@ -49,9 +47,11 @@ export const metadata = {
 // Exporting Base Layout //
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body className={`max-w-full min-w-full ${font.className}`}>
-        {children}
+    <html lang="en" suppressHydrationWarning className="dark">
+      <body className={`max-w-full min-w-full ${font.className} bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300`}>
+        <ThemeProvider>
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   );

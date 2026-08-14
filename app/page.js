@@ -13,7 +13,7 @@ import ChatBot from "../components/ChatBot";
 // Exporting Default Function for Homepage //
 export default function Homepage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-900 antialiased selection:bg-emerald-500 selection:text-white relative">
+    <main className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased selection:bg-emerald-500 selection:text-white relative transition-colors duration-300">
       <Header />
       <HomeSection />
       <Skills />

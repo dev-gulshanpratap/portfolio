@@ -74,16 +74,16 @@ export default function Skills() {
 
     // Returning JSX //
     return (
-        <section id="skills" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-200/80">
+        <section id="skills" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-200/80 dark:border-slate-800/80">
             <div className="flex flex-col items-center text-center gap-3">
-                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 shadow-sm">
-                    <FontAwesomeIcon icon={faLaptopCode} className="text-emerald-600" />
+                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm">
+                    <FontAwesomeIcon icon={faLaptopCode} className="text-emerald-600 dark:text-emerald-400" />
                     Skills & Technical Expertise
                 </div>
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900">
+                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white">
                     What I Bring to the Table
                 </h2>
-                <p className="text-base sm:text-lg text-slate-600 max-w-2xl">
+                <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl">
                     A comprehensive technical toolkit spanning Full-Stack Engineering, Data Science, Machine Learning, and Embedded IoT Systems.
                 </p>
             </div>
@@ -92,13 +92,13 @@ export default function Skills() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-12">
                 {skillCategories.map((element, key) => {
                     return (
-                        <div key={key} className="flex flex-col justify-between p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md hover:border-slate-300 transition duration-300">
+                        <div key={key} className="flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-slate-300 dark:hover:border-slate-700 transition duration-300">
                             <div>
-                                <h3 className="flex items-center gap-3 border-b border-slate-100 pb-3.5">
-                                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-900 text-white text-sm shadow-sm">
+                                <h3 className="flex items-center gap-3 border-b border-slate-100 dark:border-slate-800 pb-3.5">
+                                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-900 dark:bg-emerald-500 text-white dark:text-slate-950 text-sm shadow-sm">
                                         <FontAwesomeIcon icon={element.icon} />
                                     </span>
-                                    <span className="text-lg font-bold text-slate-900">{element.title}</span>
+                                    <span className="text-lg font-bold text-slate-900 dark:text-white">{element.title}</span>
                                 </h3>
                                 <ul className="flex flex-col gap-3.5 mt-4">
                                     {element.skills.map((skill, sKey) => {
@@ -107,15 +107,15 @@ export default function Skills() {
                                                 <div className="flex justify-between items-center text-sm font-medium">
                                                     <div className="flex items-center gap-2.5">
                                                         <FontAwesomeIcon icon={skill.icon} style={{ color: skill.color, fontSize: "16px" }} />
-                                                        <span className="text-slate-700 font-semibold">{skill.name}</span>
+                                                        <span className="text-slate-700 dark:text-slate-200 font-semibold">{skill.name}</span>
                                                     </div>
-                                                    <span className="text-xs font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded">
+                                                    <span className="text-xs font-bold text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded">
                                                         {skill.level}%
                                                     </span>
                                                 </div>
-                                                <div className="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                                                <div className="w-full h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                                                     <div
-                                                        className="h-full bg-slate-900 rounded-full"
+                                                        className="h-full bg-slate-900 dark:bg-emerald-500 rounded-full transition-all duration-500"
                                                         style={{ width: `${skill.level}%` }}
                                                     ></div>
                                                 </div>
@@ -131,21 +131,21 @@ export default function Skills() {
 
             {/* Soft Skills Section */}
             <div className="flex flex-col items-center text-center w-full my-8">
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
                     Core Strengths & Soft Skills
                 </h3>
-                <p className="text-slate-600 text-sm sm:text-base mt-1 max-w-xl">
+                <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base mt-1 max-w-xl">
                     Methodological and problem-solving attributes directly aligned with production delivery.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 w-full mt-8">
                     {softSkills.map((skill, key) => {
                         return (
-                            <div key={key} className="flex flex-col items-center text-center p-6 bg-white border border-slate-200/80 rounded-2xl shadow-sm hover:shadow-md transition duration-300">
-                                <div className="w-12 h-12 rounded-xl flex items-center justify-center bg-slate-50 border border-slate-200/60 mb-3">
+                            <div key={key} className="flex flex-col items-center text-center p-6 bg-white dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 rounded-2xl shadow-sm hover:shadow-md dark:hover:border-slate-700 transition duration-300">
+                                <div className="w-12 h-12 rounded-xl flex items-center justify-center bg-slate-50 dark:bg-slate-800 border border-slate-200/60 dark:border-slate-700 mb-3">
                                     <FontAwesomeIcon icon={skill.icon} style={{ color: skill.color, fontSize: "22px" }} />
                                 </div>
-                                <h4 className="text-base font-bold text-slate-900">{skill.name}</h4>
-                                <p className="text-xs text-slate-500 leading-relaxed mt-2">{skill.description}</p>
+                                <h4 className="text-base font-bold text-slate-900 dark:text-white">{skill.name}</h4>
+                                <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mt-2">{skill.description}</p>
                             </div>
                         );
                     })}
