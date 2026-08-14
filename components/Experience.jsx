@@ -39,7 +39,7 @@ export default function Experience() {
             badgeColor: "bg-purple-50 text-purple-700 border-purple-200",
             icon: faBrain,
             imageUrl: "/oracle-generative-ai-cert.png",
-            pdfUrl: "/certificates/Certified Generative AI Professional.pdf",
+            pdfUrl: "/certificates/oracle-generative-ai.pdf",
             description: "Advanced certification validating capability to build and deploy Generative AI solutions, LLM architectures, fine-tuning, prompt engineering, RAG pipelines, and OCI Generative AI service integration."
         },
         {
@@ -56,7 +56,7 @@ export default function Experience() {
             badgeColor: "bg-blue-50 text-blue-700 border-blue-200",
             icon: faBrain,
             imageUrl: "/oracle-data-science-cert.png",
-            pdfUrl: "/certificates/Certified Data Science Professional.pdf",
+            pdfUrl: "/certificates/oracle-data-science.pdf",
             description: "Certified proficiency in full machine learning lifecycles, training, evaluating, and deploying models using OCI Data Science, automated machine learning (AutoML), and MLOps practices."
         },
         {
@@ -72,7 +72,7 @@ export default function Experience() {
             badgeColor: "bg-teal-50 text-teal-700 border-teal-200",
             icon: faCloud,
             imageUrl: "/oracle-ai-foundations-cert.png",
-            pdfUrl: "/certificates/Certified AI Foundations Associate.pdf",
+            pdfUrl: "/certificates/oracle-ai-foundations.pdf",
             description: "Fundamental certification in artificial intelligence, machine learning algorithms, deep learning concepts, and cloud-based AI service ecosystems."
         },
         {
@@ -88,7 +88,7 @@ export default function Experience() {
             badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
             icon: faAward,
             imageUrl: "/deloitte-analytics-cert.png",
-            pdfUrl: "/certificates/Data Analytics Job Simulation.pdf",
+            pdfUrl: "/certificates/deloitte-analytics.pdf",
             description: "Completed practical simulation tasks including exploratory data analysis, telemetry analysis, forensic technology investigations, and data-driven executive presentation."
         },
         {
@@ -103,7 +103,7 @@ export default function Experience() {
             badgeColor: "bg-amber-50 text-amber-800 border-amber-200",
             icon: faBrain,
             imageUrl: "/python-datascience-cert.png",
-            pdfUrl: "/certificates/python.pdf",
+            pdfUrl: "/certificates/python-datascience.pdf",
             description: "Certified competence in Python fundamentals, data structures, working with NumPy arrays, Pandas dataframes, and end-to-end data manipulation."
         },
         {
@@ -117,7 +117,7 @@ export default function Experience() {
             badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
             icon: faDatabase,
             imageUrl: "/hackerrank-sql-cert.png",
-            pdfUrl: "/certificates/sql_intermediate certificate.pdf",
+            pdfUrl: "/certificates/hackerrank-sql.pdf",
             description: "Certified problem-solving capability in complex SQL queries, multi-table joins, nested queries, aggregate reporting, and relational database logic."
         },
     ];
