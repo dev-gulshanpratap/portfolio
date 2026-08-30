@@ -6,6 +6,7 @@ import { useState } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faCode, faCheck, faRocket, faHandshake, faTh, faGlobe, faCogs, faStar, faMicrochip, faChartLine, faExternalLinkAlt } from '@fortawesome/free-solid-svg-icons';
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
+import TiltCard from './TiltCard';
 
 // Exporting Default Function for Projects //
 export default function Projects() {
@@ -75,7 +76,7 @@ export default function Projects() {
     return (
         <section id="projects" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-200/80 dark:border-slate-800/80">
             <div className="flex flex-col items-center text-center gap-3">
-                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm">
+                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm">
                     <FontAwesomeIcon icon={faRocket} className="text-emerald-600 dark:text-emerald-400" />
                     Featured Engineering Projects
                 </div>
@@ -98,7 +99,7 @@ export default function Projects() {
                                 className={`flex items-center text-xs sm:text-sm font-semibold gap-2 cursor-pointer px-4 py-2 rounded-xl transition duration-200 ${
                                     isActive
                                         ? "bg-slate-900 dark:bg-emerald-600 text-white shadow-sm"
-                                        : "bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800"
+                                        : "bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800"
                                 }`}
                                 onClick={() => setFilterState(filter.key)}
                             >
@@ -109,11 +110,14 @@ export default function Projects() {
                     })}
                 </div>
 
-                {/* Project cards */}
+                {/* Project 3D Bento Cards */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full mt-2">
                     {projects.filter((project) => filterState === "all" || project.category === filterState).map((project, key) => {
                         return (
-                            <div key={key} className="flex flex-col justify-between rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/70 shadow-sm hover:shadow-md hover:border-slate-300 dark:hover:border-slate-700 transition duration-300 p-6 sm:p-7 gap-5">
+                            <TiltCard
+                                key={key}
+                                className="flex flex-col justify-between rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white/80 dark:bg-slate-900/75 shadow-xl backdrop-blur-md hover:border-emerald-500/50 dark:hover:border-emerald-500/50 transition duration-300 p-6 sm:p-7 gap-5"
+                            >
                                 <div className="flex flex-col gap-4">
                                     <div className="flex justify-between items-start gap-3">
                                         <div className="flex flex-wrap items-center gap-2">
@@ -167,14 +171,14 @@ export default function Projects() {
                                         <span>View Code Repository &rarr;</span>
                                     </a>
                                 </div>
-                            </div>
+                            </TiltCard>
                         );
                     })}
                 </div>
             </div>
 
             {/* Collaboration Banner */}
-            <div className="mt-16 rounded-3xl bg-slate-900 dark:bg-slate-900 border border-slate-800 text-white p-8 md:p-12 text-center flex flex-col items-center gap-4 shadow-xl">
+            <TiltCard className="mt-16 rounded-3xl bg-slate-900 dark:bg-slate-900/90 border border-slate-800 text-white p-8 md:p-12 text-center flex flex-col items-center gap-4 shadow-2xl backdrop-blur-md">
                 <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-emerald-400">
                     <FontAwesomeIcon icon={faHandshake} style={{ fontSize: "22px" }} />
                 </div>
@@ -199,7 +203,7 @@ export default function Projects() {
                         GitHub Profile
                     </a>
                 </div>
-            </div>
+            </TiltCard>
         </section>
     );
 }

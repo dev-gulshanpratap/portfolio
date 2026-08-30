@@ -2,6 +2,7 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faJsSquare, faPython, faJava, faReact, faGitAlt, faPhp, faHtml5, faCss3Alt, faGithub } from "@fortawesome/free-brands-svg-icons";
 import { faCode, faServer, faDatabase, faProjectDiagram, faHeart, faPuzzlePiece, faBrain, faClock, faLaptopCode, faChartLine, faChartBar, faMicrochip } from "@fortawesome/free-solid-svg-icons";
+import TiltCard from "./TiltCard";
 
 // Exporting Default Function for Skills //
 export default function Skills() {
@@ -30,7 +31,7 @@ export default function Skills() {
             ],
         },
         {
-            title: "Data Science",
+            title: "Data Science & ML",
             icon: faChartLine,
             skills: [
                 { name: "Pandas", level: 90, icon: faPython, color: "#150458" },
@@ -57,10 +58,20 @@ export default function Skills() {
             title: "Core Concepts",
             icon: faBrain,
             skills: [
-                { name: "DSA (Data Structures & Algorithms)", level: 88, icon: faCode, color: "#0284c7" },
-                { name: "OOP (Object-Oriented Programming)", level: 90, icon: faCode, color: "#7c3aed" },
-                { name: "DBMS (Database Management)", level: 88, icon: faDatabase, color: "#059669" },
+                { name: "DSA (Data Structures)", level: 88, icon: faCode, color: "#0284c7" },
+                { name: "OOP (Object-Oriented)", level: 90, icon: faCode, color: "#7c3aed" },
+                { name: "DBMS (Database Mgmt)", level: 88, icon: faDatabase, color: "#059669" },
                 { name: "Machine Learning", level: 85, icon: faBrain, color: "#d97706" },
+            ],
+        },
+        {
+            title: "IoT & Hardware",
+            icon: faMicrochip,
+            skills: [
+                { name: "ESP32", level: 90, icon: faMicrochip, color: "#e34f26" },
+                { name: "Embedded C", level: 85, icon: faCode, color: "#00599c" },
+                { name: "Sensors & Relays", level: 88, icon: faMicrochip, color: "#10b981" },
+                { name: "GSM & GPS Modules", level: 85, icon: faMicrochip, color: "#8b5cf6" },
             ],
         },
     ];
@@ -76,7 +87,7 @@ export default function Skills() {
     return (
         <section id="skills" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-200/80 dark:border-slate-800/80">
             <div className="flex flex-col items-center text-center gap-3">
-                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm">
+                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm">
                     <FontAwesomeIcon icon={faLaptopCode} className="text-emerald-600 dark:text-emerald-400" />
                     Skills & Technical Expertise
                 </div>
@@ -88,11 +99,14 @@ export default function Skills() {
                 </p>
             </div>
 
-            {/* Technical Skills Cards */}
+            {/* Technical Skills 3D Bento Cards */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-12">
                 {skillCategories.map((element, key) => {
                     return (
-                        <div key={key} className="flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-slate-300 dark:hover:border-slate-700 transition duration-300">
+                        <TiltCard
+                            key={key}
+                            className="flex flex-col justify-between p-6 sm:p-7 rounded-3xl bg-white/80 dark:bg-slate-900/75 border border-slate-200/80 dark:border-slate-800 shadow-xl backdrop-blur-md hover:border-emerald-500/50 dark:hover:border-emerald-500/50 transition duration-300"
+                        >
                             <div>
                                 <h3 className="flex items-center gap-3 border-b border-slate-100 dark:border-slate-800 pb-3.5">
                                     <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-900 dark:bg-emerald-500 text-white dark:text-slate-950 text-sm shadow-sm">
@@ -124,7 +138,7 @@ export default function Skills() {
                                     })}
                                 </ul>
                             </div>
-                        </div>
+                        </TiltCard>
                     );
                 })}
             </div>
@@ -140,13 +154,16 @@ export default function Skills() {
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 w-full mt-8">
                     {softSkills.map((skill, key) => {
                         return (
-                            <div key={key} className="flex flex-col items-center text-center p-6 bg-white dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 rounded-2xl shadow-sm hover:shadow-md dark:hover:border-slate-700 transition duration-300">
+                            <TiltCard
+                                key={key}
+                                className="flex flex-col items-center text-center p-6 bg-white/80 dark:bg-slate-900/75 border border-slate-200/80 dark:border-slate-800 rounded-2xl shadow-lg backdrop-blur-md hover:border-emerald-500/40 dark:hover:border-emerald-500/40 transition duration-300"
+                            >
                                 <div className="w-12 h-12 rounded-xl flex items-center justify-center bg-slate-50 dark:bg-slate-800 border border-slate-200/60 dark:border-slate-700 mb-3">
                                     <FontAwesomeIcon icon={skill.icon} style={{ color: skill.color, fontSize: "22px" }} />
                                 </div>
                                 <h4 className="text-base font-bold text-slate-900 dark:text-white">{skill.name}</h4>
                                 <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mt-2">{skill.description}</p>
-                            </div>
+                            </TiltCard>
                         );
                     })}
                 </div>

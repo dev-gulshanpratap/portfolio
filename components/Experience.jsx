@@ -17,6 +17,7 @@ import {
     faDownload
 } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import TiltCard from "./TiltCard";
 
 // Exporting Default Function for Experience //
 export default function Experience() {
@@ -137,7 +138,7 @@ export default function Experience() {
         <section id="experience" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-200/80 dark:border-slate-800/80">
             {/* Header */}
             <div className="flex flex-col items-center text-center gap-3">
-                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm">
+                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm">
                     <FontAwesomeIcon icon={faCertificate} className="text-emerald-600 dark:text-emerald-400" />
                     Verified Credentials
                 </div>
@@ -159,7 +160,7 @@ export default function Experience() {
                             className={`flex items-center text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl transition duration-200 cursor-pointer ${
                                 isActive
                                     ? "bg-slate-900 dark:bg-emerald-600 text-white shadow-sm"
-                                    : "bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800"
+                                    : "bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800"
                             }`}
                             onClick={() => setFilterCategory(filter.key)}
                         >
@@ -169,13 +170,13 @@ export default function Experience() {
                 })}
             </div>
 
-            {/* Certificate Cards Grid */}
+            {/* Certificate 3D Bento Cards Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {filteredCerts.map((cert) => {
                     return (
-                        <div
+                        <TiltCard
                             key={cert.id}
-                            className="flex flex-col justify-between rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/70 shadow-sm hover:shadow-md hover:border-slate-300 dark:hover:border-slate-700 transition duration-300 p-6 gap-5 group"
+                            className="flex flex-col justify-between rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white/80 dark:bg-slate-900/75 shadow-xl backdrop-blur-md hover:border-emerald-500/50 dark:hover:border-emerald-500/50 transition duration-300 p-6 sm:p-7 gap-5 group"
                         >
                             {/* Card Header & Content */}
                             <div className="flex flex-col gap-3.5">
@@ -233,7 +234,7 @@ export default function Experience() {
                                     </a>
                                 )}
                             </div>
-                        </div>
+                        </TiltCard>
                     );
                 })}
             </div>
@@ -245,7 +246,7 @@ export default function Experience() {
                     onClick={() => setSelectedCert(null)}
                 >
                     <div
-                        className="relative max-w-4xl w-full bg-white dark:bg-slate-900 rounded-2xl overflow-hidden shadow-2xl p-4 sm:p-6 flex flex-col max-h-[92vh] border border-slate-200 dark:border-slate-800"
+                        className="relative max-w-4xl w-full bg-white dark:bg-slate-900 rounded-3xl overflow-hidden shadow-2xl p-4 sm:p-6 flex flex-col max-h-[92vh] border border-slate-200 dark:border-slate-800"
                         onClick={(e) => e.stopPropagation()}
                     >
                         {/* Modal Header */}
@@ -270,7 +271,7 @@ export default function Experience() {
                         </div>
 
                         {/* Certificate Image View */}
-                        <div className="my-4 rounded-xl overflow-auto border border-slate-200 dark:border-slate-800 flex justify-center bg-slate-50 dark:bg-slate-950 p-2">
+                        <div className="my-4 rounded-2xl overflow-auto border border-slate-200 dark:border-slate-800 flex justify-center bg-slate-50 dark:bg-slate-950 p-2">
                             <Image
                                 src={selectedCert.imageUrl}
                                 alt={selectedCert.title}

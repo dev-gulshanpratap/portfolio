@@ -1,6 +1,7 @@
 // Importing Packages //
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGraduationCap, faMapMarkerAlt } from "@fortawesome/free-solid-svg-icons";
+import TiltCard from "./TiltCard";
 
 // Exporting Default Function for Education //
 export default function Education() {
@@ -43,7 +44,7 @@ export default function Education() {
     return (
         <section id="education" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-200/80 dark:border-slate-800/80">
             <div className="flex flex-col items-center text-center gap-3">
-                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm">
+                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm">
                     <FontAwesomeIcon icon={faGraduationCap} className="text-emerald-600 dark:text-emerald-400" />
                     Academic Pathway
                 </div>
@@ -58,7 +59,10 @@ export default function Education() {
             <div className="flex w-full flex-col gap-5 max-w-4xl mx-auto mt-12">
                 {education.map((item, key) => {
                     return (
-                        <div key={key} className="flex flex-col w-full bg-white dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 p-6 sm:p-7 rounded-2xl shadow-sm hover:shadow-md hover:border-slate-300 dark:hover:border-slate-700 transition duration-300 gap-3">
+                        <TiltCard
+                            key={key}
+                            className="flex flex-col w-full bg-white/80 dark:bg-slate-900/75 border border-slate-200/80 dark:border-slate-800 p-6 sm:p-7 rounded-3xl shadow-xl backdrop-blur-md hover:border-emerald-500/50 dark:hover:border-emerald-500/50 transition duration-300 gap-3"
+                        >
                             <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
                                 <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">{item.degree}</h3>
                                 <span className="text-xs font-semibold bg-slate-900 dark:bg-emerald-600 text-white px-3 py-1 rounded-full w-fit">{item.period}</span>
@@ -77,7 +81,7 @@ export default function Education() {
                             </div>
 
                             <p className="text-slate-600 dark:text-slate-300 text-xs sm:text-sm leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">{item.description}</p>
-                        </div>
+                        </TiltCard>
                     );
                 })}
             </div>
