@@ -8,9 +8,116 @@ html {
 }
 
 body {
-    transition: background-color 0.3s ease, color 0.3s ease;
+    transition: background-color 0.4s ease, color 0.4s ease;
+    overflow-x: hidden;
 }
 
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(100, 116, 139, 0.4);
+    border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(16, 185, 129, 0.6);
+}
+
+/* Shimmering Text Gradient Animation */
+@keyframes text-shimmer {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.animate-text-shimmer {
+    background-size: 200% auto;
+    animation: text-shimmer 6s linear infinite;
+}
+
+/* Orbiting Animation for 3D Hologram Rings */
+@keyframes orbit-cw {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes orbit-ccw {
+    from {
+        transform: rotate(360deg);
+    }
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+.animate-orbit-cw {
+    animation: orbit-cw 18s linear infinite;
+}
+
+.animate-orbit-ccw {
+    animation: orbit-ccw 14s linear infinite;
+}
+
+/* Floating Physics Animation */
+@keyframes float-slow {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-8px) rotate(1deg);
+    }
+}
+
+.animate-float-slow {
+    animation: float-slow 5s ease-in-out infinite;
+}
+
+/* Pulse Radial Glow */
+@keyframes glow-pulse {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scale(0.98);
+    }
+    50% {
+        opacity: 0.85;
+        transform: scale(1.05);
+    }
+}
+
+.animate-glow-pulse {
+    animation: glow-pulse 4s ease-in-out infinite;
+}
+
+/* Animated Border Glow */
+@keyframes border-glow-travel {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+.border-glow-animated {
+    background-size: 200% 200%;
+    animation: border-glow-travel 4s linear infinite;
+}
+
+/* Hamburger menu */
 .hamburger {
     width: 24px;
     height: 18px;
@@ -56,17 +163,4 @@ body {
 .hamburger.active span:nth-child(3) {
     top: 8px;
     transform: rotate(-135deg);
-}
-
-@keyframes updown {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(30px);
-  }
-}
-
-.animate-updown {
-  animation: updown 10s ease-in-out infinite;
 }

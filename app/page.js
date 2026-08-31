@@ -1,9 +1,9 @@
 // Importing Neccessary Packages //
 import Header from "../components/Header";
 import HomeSection from "../components/HomeSection";
-import Skills from "../components/Skills";
-import Experience from "../components/Experience";
 import Projects from "../components/Projects";
+import Experience from "../components/Experience";
+import Skills from "../components/Skills";
 import Education from "../components/Education";
 import Contact from "../components/Contact";
 import FAQ from "../components/FAQ";
@@ -19,9 +19,9 @@ export default function Homepage() {
       <div className="relative z-10">
         <Header />
         <HomeSection />
-        <Skills />
-        <Experience />
         <Projects />
+        <Experience />
+        <Skills />
         <Education />
         <Contact />
         <FAQ />
