@@ -6,79 +6,78 @@ import TiltCard from "./TiltCard";
 
 // Exporting Default Function for Skills //
 export default function Skills() {
-    // Exact skill categories from CV //
+    // Exact skill categories from CV with balanced, realistic percentages //
     const skillCategories = [
+        {
+            title: "Data Science & Analytics",
+            icon: faChartLine,
+            skills: [
+                { name: "Python", level: 82, icon: faPython, color: "#3776ab" },
+                { name: "Pandas", level: 80, icon: faPython, color: "#150458" },
+                { name: "NumPy", level: 80, icon: faPython, color: "#013243" },
+                { name: "Scikit-learn", level: 75, icon: faBrain, color: "#f7931e" },
+                { name: "Matplotlib & Seaborn", level: 78, icon: faChartBar, color: "#11557c" },
+                { name: "Plotly", level: 75, icon: faChartLine, color: "#3f4f75" },
+                { name: "Streamlit", level: 80, icon: faChartLine, color: "#ff4b4b" },
+            ],
+        },
         {
             title: "Programming Languages",
             icon: faCode,
             skills: [
-                { name: "C", level: 85, icon: faCode, color: "#a8b9cc" },
-                { name: "C++", level: 85, icon: faCode, color: "#00599c" },
-                { name: "Java", level: 88, icon: faJava, color: "#ed8b00" },
-                { name: "Python", level: 92, icon: faPython, color: "#3776ab" },
+                { name: "Python", level: 82, icon: faPython, color: "#3776ab" },
+                { name: "Java", level: 75, icon: faJava, color: "#ed8b00" },
+                { name: "C++", level: 70, icon: faCode, color: "#00599c" },
+                { name: "C", level: 72, icon: faCode, color: "#a8b9cc" },
+                { name: "JavaScript", level: 76, icon: faJsSquare, color: "#f7df1e" },
             ],
         },
         {
-            title: "Web Technologies",
-            icon: faServer,
-            skills: [
-                { name: "HTML", level: 95, icon: faHtml5, color: "#e34f26" },
-                { name: "CSS", level: 90, icon: faCss3Alt, color: "#1572b6" },
-                { name: "JavaScript", level: 88, icon: faJsSquare, color: "#f7df1e" },
-                { name: "PHP", level: 82, icon: faPhp, color: "#777bb4" },
-                { name: "React.js", level: 90, icon: faReact, color: "#61dafb" },
-                { name: "Spring Boot", level: 85, icon: faServer, color: "#6db33f" },
-            ],
-        },
-        {
-            title: "Data Science & ML",
-            icon: faChartLine,
-            skills: [
-                { name: "Pandas", level: 90, icon: faPython, color: "#150458" },
-                { name: "NumPy", level: 90, icon: faPython, color: "#013243" },
-                { name: "Scikit-learn", level: 85, icon: faBrain, color: "#f7931e" },
-                { name: "Matplotlib", level: 88, icon: faChartBar, color: "#11557c" },
-                { name: "Seaborn", level: 85, icon: faChartBar, color: "#4c72b0" },
-                { name: "Plotly", level: 88, icon: faChartLine, color: "#3f4f75" },
-                { name: "Streamlit", level: 90, icon: faChartLine, color: "#ff4b4b" },
-            ],
-        },
-        {
-            title: "Database & Tools",
+            title: "Database & Querying",
             icon: faDatabase,
             skills: [
-                { name: "MySQL", level: 90, icon: faDatabase, color: "#4479a1" },
-                { name: "Git", level: 88, icon: faGitAlt, color: "#f05032" },
-                { name: "GitHub", level: 90, icon: faGithub, color: "#333333" },
-                { name: "VS Code", level: 95, icon: faLaptopCode, color: "#007acc" },
-                { name: "XAMPP", level: 85, icon: faServer, color: "#fb7a24" },
+                { name: "MySQL / SQL", level: 78, icon: faDatabase, color: "#4479a1" },
+                { name: "DBMS Concepts", level: 76, icon: faDatabase, color: "#059669" },
+                { name: "Relational Modeling", level: 74, icon: faDatabase, color: "#007acc" },
+                { name: "Data Extraction & ETL", level: 72, icon: faChartLine, color: "#fb7a24" },
             ],
         },
         {
-            title: "Core Concepts",
+            title: "Web & Backend Technologies",
+            icon: faServer,
+            skills: [
+                { name: "HTML & CSS", level: 82, icon: faHtml5, color: "#e34f26" },
+                { name: "React.js", level: 76, icon: faReact, color: "#61dafb" },
+                { name: "Spring Boot", level: 72, icon: faServer, color: "#6db33f" },
+                { name: "PHP", level: 70, icon: faPhp, color: "#777bb4" },
+                { name: "RESTful APIs", level: 75, icon: faServer, color: "#10b981" },
+            ],
+        },
+        {
+            title: "Core CS Concepts",
             icon: faBrain,
             skills: [
-                { name: "DSA (Data Structures)", level: 88, icon: faCode, color: "#0284c7" },
-                { name: "OOP (Object-Oriented)", level: 90, icon: faCode, color: "#7c3aed" },
-                { name: "DBMS (Database Mgmt)", level: 88, icon: faDatabase, color: "#059669" },
-                { name: "Machine Learning", level: 85, icon: faBrain, color: "#d97706" },
+                { name: "DSA (Data Structures)", level: 75, icon: faCode, color: "#0284c7" },
+                { name: "OOP (Object-Oriented)", level: 78, icon: faCode, color: "#7c3aed" },
+                { name: "Statistical Reasoning", level: 76, icon: faChartLine, color: "#059669" },
+                { name: "Machine Learning Basics", level: 72, icon: faBrain, color: "#d97706" },
             ],
         },
         {
-            title: "IoT & Hardware",
+            title: "Tools & IoT Hardware",
             icon: faMicrochip,
             skills: [
-                { name: "ESP32", level: 90, icon: faMicrochip, color: "#e34f26" },
-                { name: "Embedded C", level: 85, icon: faCode, color: "#00599c" },
-                { name: "Sensors & Relays", level: 88, icon: faMicrochip, color: "#10b981" },
-                { name: "GSM & GPS Modules", level: 85, icon: faMicrochip, color: "#8b5cf6" },
+                { name: "Git & GitHub", level: 78, icon: faGithub, color: "#f05032" },
+                { name: "VS Code", level: 82, icon: faLaptopCode, color: "#007acc" },
+                { name: "ESP32 & Sensors", level: 74, icon: faMicrochip, color: "#e34f26" },
+                { name: "XAMPP Server", level: 72, icon: faServer, color: "#fb7a24" },
             ],
         },
     ];
 
     // Soft Skills strictly from CV //
     const softSkills = [
-        { name: "Problem Solving", icon: faPuzzlePiece, color: "#ef4444", description: "Analytical approach to diagnosing and solving complex algorithmic and architectural problems" },
+        { name: "Problem Solving", icon: faPuzzlePiece, color: "#ef4444", description: "Analytical approach to diagnosing and solving complex algorithmic and statistical problems" },
         { name: "Analytical Thinking", icon: faBrain, color: "#8b5cf6", description: "Evaluating dataset patterns, statistical logic, and structured backend systems" },
         { name: "Time Management", icon: faClock, color: "#10b981", description: "Managing sprint milestones, academic commitments, and production project deliverables" },
     ];
@@ -95,7 +94,7 @@ export default function Skills() {
                     What I Bring to the Table
                 </h2>
                 <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl">
-                    A comprehensive technical toolkit spanning Full-Stack Engineering, Data Science, Machine Learning, and Embedded IoT Systems.
+                    A balanced technical toolkit spanning Data Analytics, Machine Learning, Full-Stack Engineering, and Databases.
                 </p>
             </div>
 
@@ -149,7 +148,7 @@ export default function Skills() {
                     Core Strengths & Soft Skills
                 </h3>
                 <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base mt-1 max-w-xl">
-                    Methodological and problem-solving attributes directly aligned with production delivery.
+                    Methodological and problem-solving attributes directly aligned with analytical workflows.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 w-full mt-8">
                     {softSkills.map((skill, key) => {

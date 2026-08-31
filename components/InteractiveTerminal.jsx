@@ -32,7 +32,7 @@ export default function InteractiveTerminal() {
         } else if (lowCmd === "about" || lowCmd === "whoami") {
             newEntries.push({
                 type: "output",
-                text: "👨‍💻 Gulshan Pratap\n   Master of Computer Applications (MCA) @ LPU (CGPA: 7.54)\n   Full-Stack Developer • Data Analyst • IoT Engineer\n   Status: Available for SDE / Data Roles (Immediate Joiner)"
+                text: "👨‍💻 Gulshan Pratap\n   Master of Computer Applications (MCA) @ LPU (CGPA: 7.54)\n   Aspiring Data Analyst • Python & ML Practitioner • SQL\n   Status: Available for Data & Software Roles (Immediate Joiner)"
             });
         } else if (lowCmd === "skills" || lowCmd === "stack") {
             newEntries.push({

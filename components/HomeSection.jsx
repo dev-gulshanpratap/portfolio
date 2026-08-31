@@ -3,7 +3,6 @@
 
 // Importing Packages //
 import Image from 'next/image';
-import Typewriter from 'typewriter-effect';
 import TiltCard from './TiltCard';
 import InteractiveTerminal from './InteractiveTerminal';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -13,8 +12,6 @@ import {
     faRocket,
     faClock,
     faCode,
-    faTerminal,
-    faSparkles,
     faCircleCheck
 } from '@fortawesome/free-solid-svg-icons';
 
@@ -23,13 +20,13 @@ export default function HomeSection() {
     const stats = [
         { label: "MCA Academic CGPA", value: "7.54", icon: faGraduationCap, color: "text-purple-500", detail: "Lovely Professional University" },
         { label: "Industry Credentials", value: "6+", icon: faCertificate, color: "text-emerald-500", detail: "Oracle AI & Data Science Pro" },
-        { label: "Engineering Projects", value: "4+", icon: faRocket, color: "text-blue-500", detail: "Full-Stack, ML & IoT" },
+        { label: "Engineering Projects", value: "4+", icon: faRocket, color: "text-blue-500", detail: "Data Analytics, ML & Web" },
         { label: "Joining Availability", value: "Immediate", icon: faClock, color: "text-amber-500", detail: "0 Days Notice Period" },
     ];
 
     const techBadges = [
-        "React.js", "Java Spring Boot", "Python", "Pandas", "Scikit-Learn",
-        "ESP32 IoT", "Streamlit", "MySQL", "PHP", "C++", "REST APIs"
+        "Python", "Pandas", "NumPy", "Scikit-Learn", "Streamlit",
+        "Plotly", "MySQL", "React.js", "Java Spring Boot", "REST APIs"
     ];
 
     return (
@@ -46,7 +43,7 @@ export default function HomeSection() {
                                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-600 dark:bg-emerald-400"></span>
                             </span>
-                            Available for Software & Data Roles (Immediate)
+                            Available for Data & Software Roles (Immediate)
                         </div>
 
                         {/* Headline */}
@@ -54,26 +51,14 @@ export default function HomeSection() {
                             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.15]">
                                 Hi, I&apos;m <span className="text-transparent bg-clip-text bg-gradient-to-r from-slate-900 via-emerald-700 to-emerald-500 dark:from-white dark:via-emerald-300 dark:to-emerald-400">Gulshan Pratap</span>
                             </h1>
-                            <div className="text-lg sm:text-2xl font-semibold text-slate-600 dark:text-slate-300 min-h-[2.5rem]">
-                                <Typewriter
-                                    options={{
-                                        strings: [
-                                            "Full-Stack Software Developer",
-                                            "Data Analyst & ML Practitioner",
-                                            "Java Spring Boot & React Engineer",
-                                            "IoT & Embedded Systems Builder",
-                                            "Oracle Certified GenAI Professional"
-                                        ],
-                                        autoStart: true,
-                                        loop: true
-                                    }}
-                                />
-                            </div>
+                            <h2 className="text-2xl sm:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400 tracking-tight">
+                                Aspiring Data Analyst
+                            </h2>
                         </div>
 
                         {/* Bio text */}
                         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl">
-                            Master of Computer Applications student at <strong className="font-semibold text-slate-800 dark:text-white">Lovely Professional University</strong> (7.54 CGPA). Building resilient web applications, machine learning dashboards, and intelligent IoT systems with clean architecture.
+                            Master of Computer Applications student at <strong className="font-semibold text-slate-800 dark:text-white">Lovely Professional University</strong> (7.54 CGPA). Building exploratory data analysis dashboards, machine learning models, and data-driven systems with clean architecture.
                         </p>
 
                         {/* CTAs */}
