@@ -1,8 +1,29 @@
 # Gulshan Pratap — Developer & Data Analyst Portfolio
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-portfolio--g82n.vercel.app-059669?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-g82n.vercel.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](./LICENSE)
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
 Interactive personal portfolio built with **Next.js 16**, **React 19**, and **Tailwind CSS 4**, featuring a 3D Bento card layout, an interactive CLI terminal, verified certificate inspection modal, and filterable project showcases.
 
 **Live Site:** [portfolio-g82n.vercel.app](https://portfolio-g82n.vercel.app)
+
+---
+
+## Component Architecture
+
+```mermaid
+flowchart TD
+    Layout["RootLayout (app/layout.js + ThemeProvider)"] --> Page["Homepage (app/page.js)"]
+    Page --> Canvas["InteractiveCanvas3D & Header"]
+    Page --> Hero["HomeSection (Bento Stats + InteractiveTerminal)"]
+    Page --> Showcase["Projects (Category Filter) & Skills"]
+    Page --> Creds["Experience (Certificate Modal + PDF) & Education"]
+    Page --> Actions["Contact Form -> Server Action (app/Server.js)"]
+    Page --> Assistant["ChatBot (Recruiter & Technical Q&A)"]
+```
 
 ---
 
@@ -67,3 +88,9 @@ npm start
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
