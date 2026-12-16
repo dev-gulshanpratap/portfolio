@@ -1,5 +1,6 @@
 # Gulshan Pratap — Developer & Data Analyst Portfolio
 
+[![CI](https://github.com/dev-gulshanpratap/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/portfolio/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-portfolio--g82n.vercel.app-059669?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-g82n.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](./LICENSE)
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
