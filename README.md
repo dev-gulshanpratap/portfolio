@@ -13,6 +13,12 @@ Interactive personal portfolio built with **Next.js 16**, **React 19**, and **Ta
 
 ---
 
+## UI Preview
+
+![Gulshan Pratap Portfolio Preview](./docs/portfolio-preview.png)
+
+---
+
 ## Component Architecture
 
 ```mermaid
