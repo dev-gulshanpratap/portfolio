@@ -24,7 +24,7 @@ export default function Projects() {
             technologies: ["Python", "Streamlit", "Pandas", "NumPy", "Scikit-Learn", "Plotly", "GeoPandas"],
             description: "Developed an interactive exploratory data analysis (EDA) and predictive modeling dashboard using global seismic data. Extracted geospatial insights, identified risk distribution patterns, and built ML classification models to evaluate earthquake magnitude severity.",
             features: ["Exploratory Data Analysis (EDA)", "ML Predictive Severity Models", "Interactive Geospatial Plotly Maps", "Country-wise Trend Insights"],
-            githubUrl: "https://github.com/dev-gulshanpratap",
+            githubUrl: "https://github.com/dev-gulshanpratap/Earthquake_Dashboard",
             status: "Completed"
         },
         {
